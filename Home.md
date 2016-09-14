@@ -1,0 +1,9 @@
+# peskyToy wiki
+
+### Step by step guide.
+1. Download & install [Fritzing IDE] (http://fritzing.org/download/).
+2. Download & import [the Bin] (../ska_parts.fzbz) with my parts (SD-card socket and Ethernet jack).
+3. Download [the project file](../Test_board.fzz) and open into the IDE.
+
+WARNING! If you skip or incomplete step 2 you will get wry board.
+***
