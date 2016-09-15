@@ -6,4 +6,9 @@
 3. Download [the project file](../blob/master/Test_board.fzz) and open into the IDE.
 
 WARNING! If you skip or incomplete step 2 you will get wry board.
+
+## Hardware
+
+After completion of the board desine..
+
 ***
