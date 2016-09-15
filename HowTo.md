@@ -20,8 +20,6 @@ Down:
 
 ![Back] (IMG_20151123_bottom.jpg)
 
-Video:
-
-![Not working!] (scroll_index.webm)
+It's PCB of first hardware revision.
 
 ***
