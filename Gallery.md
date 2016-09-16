@@ -8,7 +8,7 @@ Bottom view.
 
 ![Bottom view](IMG_20160915_120400.jpg)
 
-Comparison of Arduino Ethernet on W5100 (left).
+Visual comparison of Arduino Ethernet on W5100 (left).
 
 ![Comparison](IMG_20160915_115520.jpg)
 
