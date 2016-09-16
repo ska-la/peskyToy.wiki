@@ -11,7 +11,8 @@ _Note, that board of hw rev.02 has different numeration of chips and some other 
 5. It can consume power from motherboard or supply one with power vice versa (J6).
 6. Interrupt and Wake-On-Lan are routed on pins 2 and 3 (J1).
 7. MISO, MOSI and CLK signals are routed on ICSP connector (J5), as result - it can be used on UNO, Mega, Yun, Zero, Due and other Arduino boards which compliant to 1.0 pinout (now supported only 5v boards, hw rev.03 must implement support 3.3v).
-8. And main feature is that ICSP connector is through-holed and users get a real stackable architecture (more than one board with SPI interface over a motherboard): other daughter boards will can be placed over the board and work together.
+8. There are 5 LEDs of different colors: 5v - red, 3v3s(SDcard power) - blue, 3v3e(Ethernet power) - white, 10M - orange and Link - green. When device operate it looks like Christmas Tree.
+9. And main feature is that ICSP connector is through-holed and users get a real stackable architecture (more than one board with SPI interface over a motherboard): other daughter boards will can be placed over the board and work together.
 
 ***
 Next [Gallery >>] (Gallery)
