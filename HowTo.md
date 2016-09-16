@@ -10,7 +10,7 @@ WARNING! If you skip or incomplete step 2 you will get wry board.
 
 ## Hardware
 
-Use Gerber's files suit for pcb produce. The [PcbWay](http://pcbway.com) is very well solution for this purpose. You can track out on-line a stage of producing. It takes circa 4 days. After 2-3 weeks awaiting of delivery, i've got high quality boards (look below).
+Use Gerber's files suit for pcb produce. The [PcbWay](http://pcbway.com) is very well solution for this purpose. You can tracking on-line a stage of producing. It takes circa 4 days. After 2-3 weeks awaiting of delivery, i've got high quality boards (look below).
 
 Up:
 
