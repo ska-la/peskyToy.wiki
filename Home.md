@@ -14,3 +14,6 @@ _Note, that board of hw rev.02 has different numeration of chips and some other 
 8. And main feature is that ICSP connector is through-holed and users get a real stackable architecture (more than one board with SPI interface over a motherboard): other daughter boards will can be placed over the board and work together.
 
 ***
+Next [Gallery >>] (Gallery)
+
+Next [HowTo >>] (HowTo)
