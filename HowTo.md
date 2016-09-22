@@ -22,6 +22,6 @@ Down:
 
 It's PCB of first hardware revision.
 
-List of all needed electronical components you can print out of the IDE.
+List of all needed electronical components you can print out of the IDE: **File -> Export -> Bill of Materials(BOM)**.
 
 ***
