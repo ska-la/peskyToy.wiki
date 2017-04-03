@@ -2,7 +2,7 @@
 
 ### Features.
 
-_Note, that board of hw rev.02 has different numeration of chips and some other elements than previous one. To see changes look at [TODO.txt] (../../blob/master/TODO.txt)_
+_Note, that board of hw rev.02 has different numeration of chips and some other elements than previous one. To see changes look at [TODO.txt](../../blob/master/TODO.txt)_
 
 1. Separated power consumption: one 3.3v regulator for SD-card (IC2) and other (IC3) for enc28j60 chip.
 2. Full size SD/TF card slot (users will can use an old fashion cards). It's placed on the PCB's bottom side.
@@ -16,6 +16,6 @@ _Note, that board of hw rev.02 has different numeration of chips and some other 
 10. And main feature is that ICSP connector is through-holed and users get a real stackable architecture (more than one board with SPI interface over a motherboard): other daughter boards will can be placed over the board and work together.
 
 ***
-Next [Gallery >>] (Gallery)
+Next [Gallery >>](Gallery)
 
-Next [HowTo >>] (HowTo)
+Next [HowTo >>](HowTo)
